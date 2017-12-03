@@ -24,3 +24,27 @@ Then you need to create you camera in setUpScene and added it to scene.
         return scene;
     }
 ```
+
+Right now you can use these methods with your camera. 
+```
+  public double getCamX() {
+        return camX;
+    }
+
+    public void setCamX(float camX) {
+        this.camX = camX;
+    }
+
+    public double getCamY() {
+        return camY;
+    }
+
+    public void setCamY(float camY) {
+        this.camY = camY;
+    }
+
+    public void setCameraAnchor(int x, int y) {
+        cAnchorX = x;
+        cAnchorY = y;
+    }
+```
