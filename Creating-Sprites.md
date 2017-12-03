@@ -25,3 +25,11 @@ There are four types of a constructor that you can use now.
   
     }
 ```
+
+Then you can use draw(Gl10 gl) method if you wanna do update outside of the mainActivity
+```
+ @Override
+    public void draw(GL10 gl) {
+...
+ }
+```
