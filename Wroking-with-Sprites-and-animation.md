@@ -24,3 +24,9 @@ To start using animation you need to use one of these constructors
          super(x, y, width, height, rows, cols, engine, texture);
     }
 ```
+
+Then you can use animation like this.
+```
+ yourPlayer.animate(15,1,5); // number of frames per second to be done (more means faster), Starting frame, End frame 
+ yourPlayer.stopAnimation(); // stops animation
+```
