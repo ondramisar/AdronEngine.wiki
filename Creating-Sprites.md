@@ -14,7 +14,7 @@ There are four types of a constructor that you can use now.
     }
 
     public Sprite(float x, float y, float width, float height, Engine engine, Texture texture) {
-    
+       //Uses your width and height  
     }
 
     public Sprite(float x, float y, int rows, int cols, Engine engine, Texture texture) {
@@ -22,7 +22,7 @@ There are four types of a constructor that you can use now.
     }
 
     public Sprite(float x, float y, float width, float height, int rows, int cols, Engine engine, Texture texture) {
-  
+     //Animation with your width and height
     }
 ```
 
