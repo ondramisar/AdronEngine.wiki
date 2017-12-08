@@ -1,4 +1,4 @@
-Scene is the main component that will render your objects
+Scene is the main component that will render your objects like [Sprites](https://github.com/ondramisar/AdronEngine/wiki/Creating-Sprites)
 
 ```
 public class YourActivity extends BasicAdrClass{
