@@ -33,3 +33,4 @@ Then you can use draw(Gl10 gl) method if you wanna do update outside of the main
 ...
  }
 ```
+For more complex working with [sprites and animataion](https://github.com/ondramisar/AdronEngine/wiki/Wroking-with-Sprites-and-animation)
