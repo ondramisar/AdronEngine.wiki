@@ -15,7 +15,7 @@ Collision system setup.
 
         return scene;
 ```
-To add body to your collision system. You need to implement CollisionBox and CollisionHandler. In your constructor, you  can pase your collisionSystem and add your entity to it, but it's better to add it to collision System in your scene creating
+To add body to your collision system. You need to implement CollisionBox and CollisionHandler. You will need to correct the returns from implemented methods. In method onCollision you can get when the body collides. In your constructor, you  can pase your collisionSystem and add your entity to it, but it's better to add it to collision System in your scene creating
 ```
 public class YourPlayer extends Sprite implements CollisionBox,CollisionHandler{
 
@@ -27,6 +27,7 @@ public class YourPlayer extends Sprite implements CollisionBox,CollisionHandler{
 
     @Override
     public void onCollision(CollisionBox c) {
+    // here you can get when the body collides
     }
 
     @Override
@@ -44,4 +45,16 @@ public class YourPlayer extends Sprite implements CollisionBox,CollisionHandler{
         return getOwner();
     }
 }
+```
+
+For debugging simply add this to your setUpScene.
+```
+ @Override
+    public Scene setUpScene() {
+        Scene scene = new Scene();
+
+        collisionSystem.showBoxes(true, scene);
+
+        return scene;
+    }
 ```
