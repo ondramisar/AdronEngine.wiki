@@ -28,6 +28,7 @@ public class YourPlayer extends Sprite implements CollisionBox,CollisionHandler{
     @Override
     public void onCollision(CollisionBox c) {
     // here you can get when the body collides
+    // from collision box you can get the entity and than get the information about the body of the other box
     }
 
     @Override
